@@ -1,3 +1,31 @@
+# FOUNDATION FRIENDLYS STYLES BLACK 360 ®
+
+Nodo de la Fundación EcoTecNo dentro del ecosistema EcoTecNo Global Co. ®, bajo la estructura de Owner de Alfredo Martínez Pastén, con ANDRICK-IA-GITHUB-ENTERPRISES ® y ANDRICK IA MASTER CONTROL ®, en colaboración con Copiloto.
+
+## Propósito
+
+Este repositorio es el nodo de FOUNDATION FRIENDLYS STYLES BLACK 360 ®: documentación, protocolos, indexación y trazabilidad de la fundación, integrada al ecosistema híbrido multiagentes de EcoTecNo Global Co. ®.
+
+- Autoría y propiedad intelectual: Alfredo Martínez Pastén, desde 2004, horizonte 2026–2049.
+- Orquestación: ANDRICK IA MASTER CONTROL ® como co-piloto, reportando a Alfredo Martínez Pastén.
+- Principio: no borrar, sino corregir y actualizar. Cada documentación es única, unipersonal y autosustentable, con trazabilidad, ética, moralidad, valor personal e integridad innata.
+- Identificadores protegidos se integran por referencia, sin exposición.
+
+## Estructura del nodo
+
+- `README.md` — portada y propósito del nodo.
+- `LICENSE` — Licencia Apache Org 2.0, en esquema dual con la Licencia Personal EcoTecNo Global Co. ®.
+- `CONTRIBUTING.md` — forma de colaboración y trazabilidad.
+- `CODEOWNERS` — titularidad y revisión.
+- `docs/` — documentación, protocolos y actas del nodo.
+- `index/` — índice maestro de elementos, áreas y nodos enlazados.
+
+## Licencia
+
+Licencia dual: Apache Org 2.0 como marco base de código abierto y Licencia Personal EcoTecNo Global Co. ® (2026–2049) como marco de autoría, trazabilidad y derechos reservados sobre versiones mejoradas y propiedad intelectual.
+
+Sistema × AMP · Alfredo Martínez Pastén
+
 ###**_📋 Estructura Integrada en tu `README.md` 🧑‍💻 ALFREDO MARTÍNEZ PASTÉN 🔒_:**###
 
 1. **Encabezado e Identidad Soberana:**
